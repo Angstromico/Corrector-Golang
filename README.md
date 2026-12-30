@@ -224,7 +224,7 @@ CorrectorOrtografico/
 - [ ] Pruebas unitarias para oraciones compuestas y casos de puntuación.
 
 ### **Fase 3: Slice de Corrección Ortográfica (Spellcheck)**
-- [ ] Integrar el diccionario base de frecuencias del español en `assets/dict/`.
+- [x] Integrar el diccionario base de frecuencias del español en `assets/dict/`.
 - [ ] Implementar el algoritmo de corrección (SymSpell / Damerau-Levenshtein) en Go puro para sugerencias rápidas.
 - [ ] Soporte para mayúsculas iniciales, acentuación y palabras con guiones.
 - [ ] Pruebas de rendimiento: verificación de textos largos (< 10 ms por página).
