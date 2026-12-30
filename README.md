@@ -94,7 +94,8 @@ internal/
 └── features/                   # Rebanadas verticales (Vertical Slices)
     ├── spellcheck/             # SLICE 1: Corrección ortográfica
     │   ├── dictionary.go       # Carga de léxico y lemas en español
-    │   ├── distance.go         # Algoritmo de distancia (Damerau-Levenshtein / SymSpell)
+    │   ├── distance.go         # Distancia Damerau-Levenshtein
+    │   ├── suggester.go        # Generador SymSpell de candidatos
     │   └── spellcheck.go       # Servicio y regla de ortografía
     │
     ├── grammar/                # SLICE 2: Corrección gramatical (Motor AST)
@@ -226,7 +227,8 @@ CorrectorOrtografico/
 ### **Fase 3: Slice de Corrección Ortográfica (Spellcheck)**
 - [x] Integrar el diccionario base de frecuencias del español en `assets/dict/`.
 - [x] Implementar el algoritmo de corrección (SymSpell / Damerau-Levenshtein) en Go puro para sugerencias rápidas.
-- [ ] Soporte para mayúsculas iniciales, acentuación y palabras con guiones.
+- [x] Preservar mayúsculas y acentuación en las sugerencias.
+- [ ] Soporte para palabras con guiones.
 - [ ] Pruebas de rendimiento: verificación de textos largos (< 10 ms por página).
 
 ### **Fase 4: Slice de Reglas Gramaticales con AST (Grammar Engine)**
