@@ -117,12 +117,13 @@ func isSentenceTerminator(tok *token.Token) bool {
 func hasBlankLine(value string) bool {
 	lineBreaks := 0
 	for i := 0; i < len(value); i++ {
-		if value[i] == '\r' {
+		switch value[i] {
+		case '\r':
 			lineBreaks++
 			if i+1 < len(value) && value[i+1] == '\n' {
 				i++
 			}
-		} else if value[i] == '\n' {
+		case '\n':
 			lineBreaks++
 		}
 		if lineBreaks >= 2 {
