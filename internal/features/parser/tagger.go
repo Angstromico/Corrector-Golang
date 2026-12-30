@@ -22,6 +22,7 @@ var closedClass = buildClosedClass()
 var adjectiveForms = map[string]string{
 	"alto": "alto", "alta": "alto", "altos": "alto", "altas": "alto",
 	"bajo": "bajo", "baja": "bajo", "bajos": "bajo", "bajas": "bajo",
+	"blanco": "blanco", "blanca": "blanco", "blancos": "blanco", "blancas": "blanco",
 	"bueno": "bueno", "buena": "bueno", "buenos": "bueno", "buenas": "bueno",
 	"bonito": "bonito", "bonita": "bonito", "bonitos": "bonito", "bonitas": "bonito",
 	"difícil": "difícil", "difíciles": "difícil",
